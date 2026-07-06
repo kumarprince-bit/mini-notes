@@ -1,0 +1,14 @@
+{
+  "name": "mini-notes",
+  "version": "1.0.0",
+  "description": "Tiny notes API to verify DB writes on a pipeline deploy",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
